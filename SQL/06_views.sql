@@ -1,6 +1,6 @@
 -- ============================================================
 -- Movie Analytics with SQL
--- File: 07_views.sql
+-- File: 06_views.sql
 --
 -- Create reusable views for common analysis.
 -- ============================================================

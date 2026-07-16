@@ -1,6 +1,6 @@
 -- ============================================================
 -- Movie Analytics with SQL
--- File: 06_analysis.sql
+-- File: 05_analysis.sql
 --
 -- Business-oriented analysis using SQL.
 -- ============================================================

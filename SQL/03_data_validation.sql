@@ -1,6 +1,6 @@
 -- ============================================================
 -- Movie Analytics with SQL
--- File: 04_data_validation.sql
+-- File: 03_data_validation.sql
 --
 -- This script checks the quality of the imported data before
 -- starting the analysis. No data is modified.

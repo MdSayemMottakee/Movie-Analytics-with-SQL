@@ -1,6 +1,6 @@
 -- ============================================================
 -- Movie Analytics with SQL
--- File: 05_exploration.sql
+-- File: 04_exploration.sql
 --
 -- Basic exploration of the dataset to understand its structure
 -- before performing deeper analysis.
